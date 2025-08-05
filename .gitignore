@@ -1,0 +1,8 @@
+# Ignorar carpetas
+build/
+db/
+dist/
+env/
+
+# Ignorar archivo específico
+gestionstock.spec
